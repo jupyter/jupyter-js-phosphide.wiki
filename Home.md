@@ -1,6 +1,7 @@
 A good name for the new application?
 
 - JupyterLab
+- JupyterWorkbench
 - JupyterJournal
 - JupyterLab
 - JupyterGallery
