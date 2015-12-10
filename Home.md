@@ -24,3 +24,4 @@ alternatives joked about
 - **JupyterSpaceBench**
 - **Galileo**
 - **JupyterSparkle**
+- **Eclypse**
