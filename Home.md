@@ -2,6 +2,7 @@ A good name for the new application?
 
 - **JupyterLab**
 - **JupyterWorkbench**
+- **JupyterBench**
 - **JupyterJournal**
 - **JupyterGallery**
 - **JupyterWorkSpace**
