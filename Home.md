@@ -11,6 +11,11 @@ A good name for the new application?
 - **JupyterForge**
 - **JupyterWorks**
 - **JupyterDesk**
+- **Jupyter Explore**, **Jupyter Explorer**
+- **Jupyter Develop**, **Jupyter Developer**
+- **Jupyter Interface**
+- **Jupyter Development Environment** (JDE?)
+- **Galyleo**
 
 alternatives joked about
 
@@ -18,3 +23,4 @@ alternatives joked about
 - **JupyterSpaceStudio**
 - **JupyterSpaceBench**
 - **Galileo**
+- **JupyterSparkle**
