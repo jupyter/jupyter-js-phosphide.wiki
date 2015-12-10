@@ -6,7 +6,7 @@ A good name for the new application?
 - JupyterGallery
 - JupyterWorkSpace
 - JupyterStation
-- JupyterIO - a moon of Jupyter, but also could stand for Interactive Office or Input/Output.  It does appear that jupyter.io is squatted on.
+- JupyterIO or Jupyter.IO - a moon of Jupyter, but also could stand for Interactive Office or Input/Output.  It does appear that jupyter.io is squatted on.
 - JupyterFoundry
 - JupyterForge
 - JupyterWorks
