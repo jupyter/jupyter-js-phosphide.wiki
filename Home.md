@@ -25,4 +25,5 @@ alternatives joked about
 - **Galileo**
 - **JupyterSparkle**
 - **Eclypse**
-- **iJupyter** or **yJupyter**
+- **IJupyter** (Jupyter, but better since it's Interactive Jupyter :)
+- **yJupyter**
