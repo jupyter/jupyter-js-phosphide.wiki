@@ -17,3 +17,4 @@ alternatives joked about
 - **JupyterFunSpace**
 - **JupyterSpaceStudio**
 - **JupyterSpaceBench**
+- **Galileo**
