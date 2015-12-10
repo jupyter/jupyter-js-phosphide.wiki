@@ -14,6 +14,6 @@ A good name for the new application?
 
 alternatives joked about
 
-- JupyterFunSpace
-- JupyterSpaceStudio
-- JupyterSpaceBench
+- **JupyterFunSpace**
+- **JupyterSpaceStudio**
+- **JupyterSpaceBench**
