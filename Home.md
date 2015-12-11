@@ -1,5 +1,6 @@
 A good name for the new application?
 
+- **Jupyter**, just Jupyter.
 - **JupyterLab**
 - **JupyterWorkbench**
 - **JupyterBench**
